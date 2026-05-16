@@ -140,6 +140,3 @@ https://github.com/KratwishSagdeo/mini-project
 - Multiple output styles (Recruiter-focused, Technical, Impact-based)
 - Better understanding of project workflows and implementation logic
 
-## Demo
-
-![Demo](assets/demo.png)
