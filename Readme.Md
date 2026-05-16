@@ -139,3 +139,7 @@ https://github.com/KratwishSagdeo/mini-project
 - Improved contextual reasoning using larger semantic models
 - Multiple output styles (Recruiter-focused, Technical, Impact-based)
 - Better understanding of project workflows and implementation logic
+
+## Demo
+
+![Demo](assets/demo.png)
