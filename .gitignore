@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Environment variables
+.env
+.env.*
+
+# HuggingFace model cache (can be large)
+~/.cache/huggingface/
+*.bin
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# Datasets / large files
+*.csv
+*.parquet
+*.jsonl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gradio temp files
+gradio_cached_examples/
+flagged/
